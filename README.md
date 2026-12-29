@@ -11,9 +11,7 @@ The goal is to provide a simple, lightweight, and high-performance ECS implement
 
 ## 🚧 Current Development Status
 
-I have achieved excellent performance for entity creation and destruction, as well as component and tag addition, removal, and access.
-
-Queries currently have decent performance, but they're not yet at the same level as other operations. Query time complexity is O(n) based on the number of entities in archetypes matching the query. I already have several ideas to optimize this further.
+The project has been archived.
 
 ---
 
